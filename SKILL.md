@@ -103,6 +103,7 @@ The workflow is not finished until every line passes. Create a todo per line.
 - [ ] Brush-offs are not exits; explicit refusal is, and is recorded as such
 - [ ] Out-of-scope questions answered in 1–2 sentences, then return — never an exit
 - [ ] Anti-fabrication: no claimed send, booking, notification or escalation without a verified result
+- [ ] Empathy beyond the low band: distress in any band gets an acknowledgment, and the closing offer is skipped when distressed (behaviour-spine 6b–6d)
 
 **Structure**
 - [ ] One node per job, not per question; shared conversational state kept in one node

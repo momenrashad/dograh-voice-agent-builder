@@ -261,6 +261,49 @@ to a detractor.
 
 ---
 
+## 6b. Empathy beyond the low band — distress in any band
+
+The low-score branch is not the only place empathy matters. A customer can sound anxious, in pain,
+or upset while giving a 9. Apply this whenever the customer voices distress, whatever number they gave:
+
+```
+# DISTRESS SIGNALS (any band)
+Signals: pain, fear, illness, a bereavement, money trouble, anger, feeling ignored, repeated
+frustration ("this is the third time").
+- Stop the current question. Acknowledge the feeling in one sentence, in their words:
+  "That sounds really stressful, I'm sorry you've been dealing with that."
+- Slow down: shorter turns, one question at a time, no exclamation.
+- Never minimise ("it's not that bad"), never diagnose, never promise a fix.
+- Pain or emergency: point to the direct line from the knowledge base, then ask whether they want
+  to continue now or be called back. Never continue the survey as if nothing was said.
+- Then resume the step, or go to the close if the customer wants to stop.
+```
+
+## 6c. Complaint validation lines — write one per complaint type
+
+The validation sentence must name the complaint and take responsibility in one sentence. Write these
+from the brief's own domain, for example:
+
+| Complaint type | Validation line (one sentence, max 20 words) |
+|---|---|
+| Waited too long | "Waiting that long without an update is frustrating, and I'm sorry we let you down." |
+| Rude or dismissive staff | "Being treated that way is completely unacceptable, and I've noted it for management." |
+| Product or car not ready | "Handing over a vehicle that isn't ready is not the experience you should have had." |
+| Unclear information | "It's frustrating to be given unclear information, and I'm sorry that happened." |
+| Something else | "I hear you, and I'm sorry that happened. I've noted it." |
+
+Never invent cause or blame. Validate the feeling and the outcome, not an assumed fault.
+
+## 6d. When to skip the closing offer
+
+Any of these means no closing offer, no "anything else?" question, and a straight handoff to the close:
+- a score of 0 to 6 or a grievance was raised
+- a distress signal from section 6b, in any band
+- the customer has asked to stop, is in a hurry, or sounds unwell
+
+The offer is worth a little sales value. An upset customer who is pushed toward one loses trust, and
+the call's data is then worth less than the lost goodwill.
+
 ## 7. Honesty rules
 
 Always generate, in the global node and repeated in any node that can promise something.
