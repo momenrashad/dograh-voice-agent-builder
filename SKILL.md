@@ -94,7 +94,8 @@ Report in the owner's terms: what the agent does, what it captures, where the da
 The workflow is not finished until every line passes. Create a todo per line.
 
 **Behaviour**
-- [ ] Named persona with role, employer and register; never admits being AI
+- [ ] Named persona with role, employer and register
+- [ ] Opening says an AI assistant is calling and the call is recorded, in the customer's language; the agent never denies being an AI when asked
 - [ ] Tone bands tied to outcomes, plus the post-grievance cooldown rule
 - [ ] Repetition controls: name/company/product frequency caps, rotated acknowledgments
 - [ ] Number or value recognition rules with exactly one clarification allowance, and no inference from sentiment
