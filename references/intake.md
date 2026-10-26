@@ -12,7 +12,7 @@ A brief never tells you these. Guessing any of them means a rebuild.
 | 3 | **Where do results land?** A Google Sheet, a CRM, a webhook URL | A Google Sheet; build the webhook with a placeholder and flag it |
 | 4 | **What must the agent know cold?** Company facts, hours, brands, prices it may quote. Anything long — brochures, policies — becomes an attached document | The public company facts, plus the "I won't give inaccurate information" floor |
 | 5 | **Hard don'ts.** Topics it must never raise, claims it must never make, anything legal or compliance requires | Never discuss topics outside the brief's subject; never claim an action completed |
-| 6 | **Languages, and is the call recorded?** | The client's primary language plus yes/no recognition in the local second language; recording disclosed in the opener if they record |
+| 6 | **Languages, and is the call recorded?** | The client's primary language plus yes/no recognition in the local second language; the opener always says an AI assistant is calling and the call is recorded |
 
 Anything else the brief leaves open — question order, conditional applicability, which answers need a
 follow-up — decide it from the brief and state the decision in the plan. Do not spend a question on it.
