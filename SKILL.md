@@ -11,7 +11,15 @@ A client brief supplies roughly 5% of a production voice agent: the questions an
 
 **Core principle: the brief is the content, this skill is the quality.**
 
-**Gold standard:** Dograh workflow **11525** (Al Rostamani Group — Outbound Customer Experience Survey). It is the quality bar every build is measured against, and reading it is a required step in Stage 3 — never reconstruct it from memory.
+**Gold standard:** the gold workflow, an outbound customer experience survey, is the quality bar every build is measured against. Reading it is a required step in Stage 3 — never reconstruct it from memory.
+
+## Inputs the host supplies
+
+| Input | What it is |
+|---|---|
+| `gold_workflow_id` | The id of the gold workflow **in the Dograh organisation you are building in**. Dograh only lets a key read workflows of its own organisation, so the id differs between organisations and is never fixed in this skill. |
+
+If `gold_workflow_id` was not supplied, stop and say so before Stage 3. Do not fall back to an id you remember: it belongs to a different organisation and the call will fail or read the wrong workflow. If `get_workflow_code` cannot read the id you were given, report that instead of building without the exemplar.
 
 ## When to Use
 
@@ -70,7 +78,7 @@ platform's own authoring rules.
    written. Keep that template's structure, then reconcile it with the chosen register per
    `references/behaviour-spine.md` (its filler-word defaults contradict a polished executive
    register; pick one and apply it consistently)
-4. `get_workflow_code` with `workflow_id: 11525` — read the exemplar's wording for the blocks being
+4. `get_workflow_code` with `workflow_id: <gold_workflow_id>` — read the exemplar's wording for the blocks being
    written and quote from it rather than paraphrasing
 
 Then call `get_node_type` for each node type and emit against the fields it returns, not remembered
@@ -117,7 +125,7 @@ The workflow is not finished until every line passes. Create a todo per line.
 
 **Data**
 - [ ] Two fields per question (value + comment), one boolean per conditional
-- [ ] The four standing fields: status, outcome, escalation flag, executive summary
+- [ ] The four standing fields, by these exact names: `completion_status`, `call_outcome`, `escalation_required` (with `escalation_reason`), `executive_summary_notes`
 - [ ] Unknowns are null, never guessed; partial is labelled partial
 - [ ] Webhook carries initial context and gathered context
 - [ ] QA node with one named check per hard rule in the prompts, strict JSON output

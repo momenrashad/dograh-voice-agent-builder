@@ -20,7 +20,7 @@ every node type before emitting it. Call `list_node_types` if unsure what exists
 
 **Split a node when the job changes, never when the topic changes.**
 
-Workflow 11525 runs all five survey questions inside a single `agentNode`. Splitting them into five
+The gold workflow runs all five survey questions inside a single `agentNode`. Splitting them into five
 nodes destroys the shared state — which question is active, whether a grievance already happened,
 which acknowledgments have been used — so the agent comes back cheerful two questions after a
 complaint. One employee handling the whole conversation, not four passing the phone around.
