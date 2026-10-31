@@ -18,7 +18,7 @@ Then four standing fields on every workflow, regardless of brief:
 
 | Field | Type | Purpose |
 |---|---|---|
-| `<status>` e.g. `survey_completion_status` | string | fully_completed / partially_completed / refused / rescheduled |
+| `completion_status` | string | fully_completed / partially_completed / refused / rescheduled |
 | `call_outcome` | string | the enumerated outcome taxonomy below |
 | `escalation_required` + `escalation_reason` | boolean + string | whether a human must follow up, and why |
 | `executive_summary_notes` | string | a concise written summary with recommended actions |
@@ -30,12 +30,12 @@ Five questions become ~23 fields this way without anyone designing it by hand.
 ```
 call_outcome: promoter_completed, passive_completed, detractor_escalated, callback_scheduled,
               survey_refused, wrong_person, ended_early
-status: fully_completed only if all applicable required values and required follow-ups were
-        captured; partially_completed if any required value remains unknown or missing; refused
-        for explicit refusal before answering; rescheduled for a requested later contact.
+completion_status: fully_completed only if all applicable required values and required follow-ups were
+                   captured; partially_completed if any required value remains unknown or missing; refused
+                   for explicit refusal before answering; rescheduled for a requested later contact.
 ```
 
-Adapt the names to the domain (`qualified`, `disqualified`, `appointment_booked`, `no_answer`), but
+The four field names are fixed (`completion_status`, `call_outcome`, `escalation_required`, `executive_summary_notes`) because dashboards read them by name; Dograh also silently drops an answer named `call_status`, `call_disposition` or `mapped_call_disposition`. Adapt the outcome values to the domain (`qualified`, `disqualified`, `appointment_booked`, `no_answer`), but
 always enumerate them. A free-text outcome field is useless in a spreadsheet.
 
 ## Extraction prompt rules
